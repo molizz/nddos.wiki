@@ -1,3 +1,23 @@
 
-* auto-gen TOC:
-{:toc}
+* [[Getting Started]]
+* [[The Basics]]
+* [[Best Practices]]
+* [[Using Redis]]
+* [[Error Handling]]
+* [[Advanced Options]]
+* [[Scheduled Jobs]]
+* [[Delayed Extensions]]
+* [[Active Job]]
+* [[Deployment]]
+* [[Monitoring]]
+* [[Internals]]
+* [[API]]
+* [[Middleware]]
+* [[Resque Compatibility]]
+* [[Logging]]
+* [[Signals]]
+* [[FAQ]]
+* [[Testing]]
+* [[Sharding]]
+* [[Problems and Troubleshooting]]
+* [[Related Projects]] - 3rd party add-ons for Sidekiq
