@@ -1,20 +1,5 @@
-# Heading 0
-
-Headings before MarkdownTOC tags will be ignored.
-
-
-
-- [Heading 1]
-  - [Heading 2]
-  - [Heading 3]
-
-
-
-# Heading 1
-Lorem ipsum...
-
-## Heading 2
-Lorem ipsum...
-
-## Heading 3
-Lorem ipsum...
+- [Heading 1](#heading-1)
+  - [Heading 2](#heading-2)
+  - [Heading 3](#heading-3)
+  - [Heading 4](#heading-4)
+- [Heading with anchor](#with-anchor)
